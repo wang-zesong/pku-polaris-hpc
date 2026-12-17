@@ -28,6 +28,17 @@ git clone https://github.com/wang-zesong/pku-polaris-hpc.git \
 
 使用时，把 `$pku-polaris-hpc` 加在 **Codex 对话**开头，然后写下你的任务。以下示例可直接粘贴到对话中。
 
+### 英文版技能
+
+[英文版](pku-polaris-hpc-en/SKILL.md)包含相同的操作指导、参考资料和最小作业脚本，在 Codex 中用 `$pku-polaris-hpc-en` 调用。若已按上面的步骤克隆中文版仓库，可以在**本地终端**把英文子目录复制到个人技能目录：
+
+```bash
+cp -R "$HOME/.agents/skills/pku-polaris-hpc/pku-polaris-hpc-en" \
+  "$HOME/.agents/skills/pku-polaris-hpc-en"
+```
+
+如果英文技能已经出现在列表中，直接调用即可。把下方示例中的技能名换成 `$pku-polaris-hpc-en`，即可用英文获得同一流程的指导。
+
 ## 北极星新手示例
 
 ### 1. 第一次登录和查看分区
