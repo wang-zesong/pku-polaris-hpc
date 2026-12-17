@@ -1,5 +1,7 @@
 # 北大北极星集群 Codex 技能
 
+[English README](pku-polaris-hpc-en/README.md)
+
 `pku-polaris-hpc` 帮你用中文完成北京大学北极星高性能计算集群上的日常操作。从第一次登录、跑通一个最小作业，到批量处理科研数据，都可以在 Codex 中直接提问，或让它根据现有代码生成和检查脚本。
 
 ## 能做什么
